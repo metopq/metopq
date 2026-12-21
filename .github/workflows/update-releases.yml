@@ -1,0 +1,39 @@
+﻿name: Update Live Release Counter
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync live GitHub releases into README.md
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_USERNAME: metopq
+        run: python3 scripts/update_release_stats.py
+
+      - name: Commit updated README.md if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No release changes."
+            exit 0
+          fi
+          git config user.name "Rashid"
+          git config user.email "metopq@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(profile): sync live published release count"
+          git push
