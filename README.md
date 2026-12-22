@@ -209,10 +209,11 @@ These 12 repositories are **just the foundation**. I am actively expanding this 
 ## Live Published Releases
 
 <!-- LIVE-RELEASES:START -->
-[https://img.shields.io/badge/Published_Releases-17-orange?style=for-the-badge&logo=github] [https://img.shields.io/badge/Released_Repos-16-blue?style=for-the-badge&logo=github]
+[https://img.shields.io/badge/Published_Releases-18-orange?style=for-the-badge&logo=github] [https://img.shields.io/badge/Released_Repos-16-blue?style=for-the-badge&logo=github]
 
 | Repository | Latest Release | Published | Stars |
 | --- | --- | --- | --- |
+| [`watt-osc`](https://github.com/metopq/watt-osc) | [`v2.3.0`](https://github.com/metopq/watt-osc/releases/tag/v2.3.0) | `2026-12-22` | `1` |
 | [`bitcoin-endgame-ai-cryptography`](https://github.com/metopq/bitcoin-endgame-ai-cryptography) | [`v1.0.0`](https://github.com/metopq/bitcoin-endgame-ai-cryptography/releases/tag/v1.0.0) | `2026-12-21` | `1` |
 | [`slopsquat-guard`](https://github.com/metopq/slopsquat-guard) | [`v1.0.0`](https://github.com/metopq/slopsquat-guard/releases/tag/v1.0.0) | `2026-12-20` | `0` |
 | [`skill-audit`](https://github.com/metopq/skill-audit) | [`v1.0.0`](https://github.com/metopq/skill-audit/releases/tag/v1.0.0) | `2026-12-20` | `0` |
@@ -226,9 +227,8 @@ These 12 repositories are **just the foundation**. I am actively expanding this 
 | [`agent-saga`](https://github.com/metopq/agent-saga) | [`v1.0.0`](https://github.com/metopq/agent-saga/releases/tag/v1.0.0) | `2026-12-20` | `1` |
 | [`agent-passport`](https://github.com/metopq/agent-passport) | [`v1.0.0`](https://github.com/metopq/agent-passport/releases/tag/v1.0.0) | `2026-12-20` | `1` |
 | [`a2a-guard`](https://github.com/metopq/a2a-guard) | [`v0.2.0`](https://github.com/metopq/a2a-guard/releases/tag/v0.2.0) | `2026-12-20` | `0` |
-| [`pocketdesk`](https://github.com/metopq/pocketdesk) | [`apk-latest`](https://github.com/metopq/pocketdesk/releases/tag/apk-latest) | `2026-12-14` | `1` |
 | [`mcp-guard`](https://github.com/metopq/mcp-guard) | [`v1.0.1`](https://github.com/metopq/mcp-guard/releases/tag/v1.0.1) | `2026-12-08` | `1` |
 | [`seeker-lens`](https://github.com/metopq/seeker-lens) | [`v1.0.0`](https://github.com/metopq/seeker-lens/releases/tag/v1.0.0) | `2026-12-07` | `1` |
 
-*Auto-synced from GitHub API on `2026-12-22 10:40 UTC`.*
+*Auto-synced from GitHub API on `2026-12-22 13:29 UTC`.*
 <!-- LIVE-RELEASES:END -->
