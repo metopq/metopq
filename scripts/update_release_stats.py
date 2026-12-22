@@ -80,18 +80,20 @@ def main() -> int:
     release_rows.sort(reverse=True)
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
+    b1 = f"https://img.shields.io/badge/Published_Releases-{total_releases}-orange?style=for-the-badge&logo=github"
+    b2 = f"https://img.shields.io/badge/Released_Repos-{len(release_rows)}-blue?style=for-the-badge&logo=github"
+    badges = f"[{b1}] [{b2}]"
+
     lines = [
         START,
-        f"[https://img.shields.io/badge/Published_Releases-{total_releases}-orange?style=for-the-badge&logo=github] "
-        f"[https://img.shields.io/badge/Released_Repos-{len(release_rows]}-blue?style=for-the-badge&logo=github)",
+        badges,
         "",
         "| Repository | Latest Release | Published | Stars |",
         "| --- | --- | --- | --- |",
     ]
     for date, name, tag, url, stars in release_rows:
-        lines.append(
-            f"| [`{name}`](https://github.com/{USERNAME}/{name}) | [`{tag}`]({url}) | `{date}` | `{stars}` |"
-        )
+        repo_url = f"https://github.com/{USERNAME}/{name}"
+        lines.append(f"| [`{name}`]({repo_url}) | [`{tag}`]({url}) | `{date}` | `{stars}` |")
     lines.append("")
     lines.append(f"*Auto-synced from GitHub API on `{updated}`.*")
     lines.append(END)
