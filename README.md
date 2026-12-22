@@ -205,3 +205,30 @@ These 12 repositories are **just the foundation**. I am actively expanding this 
 - **Systems & Languages:** Python (`3.10+` stdlib systems programming — `sqlite3` WAL, `ast`, `hmac`/`hashlib`, `math`, `tomllib`), JavaScript / TypeScript, Bash / PowerShell.
 - **Protocols & Compliance:** `MCP` (stdio) · `A2A v1.0` · `SARIF 2.1.0` · IETF `Idempotency-Key` · GitHub Actions Marketplace · `NIST AI RMF 1.0` · `OWASP ASI` · `ISO/IEC 27001:2022` · `SOC 2 Type II` · `EU AI Act`.
 - **Open to Work (Remote / Global):** Full-time engineering, applied AI systems research, agent security architecture, formal verification tooling, and open-source consulting. Open an issue or discussion on any repository above to connect.
+
+## Live Published Releases
+
+<!-- LIVE-RELEASES:START -->
+[https://img.shields.io/badge/Published_Releases-17-orange?style=for-the-badge&logo=github] [https://img.shields.io/badge/Released_Repos-16-blue?style=for-the-badge&logo=github]
+
+| Repository | Latest Release | Published | Stars |
+| --- | --- | --- | --- |
+| [`bitcoin-endgame-ai-cryptography`](https://github.com/metopq/bitcoin-endgame-ai-cryptography) | [`v1.0.0`](https://github.com/metopq/bitcoin-endgame-ai-cryptography/releases/tag/v1.0.0) | `2026-12-21` | `1` |
+| [`slopsquat-guard`](https://github.com/metopq/slopsquat-guard) | [`v1.0.0`](https://github.com/metopq/slopsquat-guard/releases/tag/v1.0.0) | `2026-12-20` | `0` |
+| [`skill-audit`](https://github.com/metopq/skill-audit) | [`v1.0.0`](https://github.com/metopq/skill-audit/releases/tag/v1.0.0) | `2026-12-20` | `0` |
+| [`shadow-ai-scan`](https://github.com/metopq/shadow-ai-scan) | [`v0.2.0`](https://github.com/metopq/shadow-ai-scan/releases/tag/v0.2.0) | `2026-12-20` | `0` |
+| [`numguard`](https://github.com/metopq/numguard) | [`v0.2.0`](https://github.com/metopq/numguard/releases/tag/v0.2.0) | `2026-12-20` | `1` |
+| [`memguard`](https://github.com/metopq/memguard) | [`v1.0.0`](https://github.com/metopq/memguard/releases/tag/v1.0.0) | `2026-12-20` | `0` |
+| [`eval-gate`](https://github.com/metopq/eval-gate) | [`v0.2.0`](https://github.com/metopq/eval-gate/releases/tag/v0.2.0) | `2026-12-20` | `0` |
+| [`enterprise-ai-50`](https://github.com/metopq/enterprise-ai-50) | [`v1.0.0`](https://github.com/metopq/enterprise-ai-50/releases/tag/v1.0.0) | `2026-12-20` | `1` |
+| [`cost-per-outcome`](https://github.com/metopq/cost-per-outcome) | [`v0.2.0`](https://github.com/metopq/cost-per-outcome/releases/tag/v0.2.0) | `2026-12-20` | `1` |
+| [`autonomy-gate`](https://github.com/metopq/autonomy-gate) | [`v1.0.0`](https://github.com/metopq/autonomy-gate/releases/tag/v1.0.0) | `2026-12-20` | `0` |
+| [`agent-saga`](https://github.com/metopq/agent-saga) | [`v1.0.0`](https://github.com/metopq/agent-saga/releases/tag/v1.0.0) | `2026-12-20` | `1` |
+| [`agent-passport`](https://github.com/metopq/agent-passport) | [`v1.0.0`](https://github.com/metopq/agent-passport/releases/tag/v1.0.0) | `2026-12-20` | `1` |
+| [`a2a-guard`](https://github.com/metopq/a2a-guard) | [`v0.2.0`](https://github.com/metopq/a2a-guard/releases/tag/v0.2.0) | `2026-12-20` | `0` |
+| [`pocketdesk`](https://github.com/metopq/pocketdesk) | [`apk-latest`](https://github.com/metopq/pocketdesk/releases/tag/apk-latest) | `2026-12-14` | `1` |
+| [`mcp-guard`](https://github.com/metopq/mcp-guard) | [`v1.0.1`](https://github.com/metopq/mcp-guard/releases/tag/v1.0.1) | `2026-12-08` | `1` |
+| [`seeker-lens`](https://github.com/metopq/seeker-lens) | [`v1.0.0`](https://github.com/metopq/seeker-lens/releases/tag/v1.0.0) | `2026-12-07` | `1` |
+
+*Auto-synced from GitHub API on `2026-12-22 10:40 UTC`.*
+<!-- LIVE-RELEASES:END -->
