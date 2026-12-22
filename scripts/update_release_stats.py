@@ -1,10 +1,11 @@
-﻿"""Auto-update live published GitHub release count & table in profile README.md."""
+"""Auto-update live published GitHub release count & table in profile README.md."""
 
 from __future__ import annotations
 
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,11 +21,12 @@ def gh_get(url: str):
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": f"{USERNAME}-profile-release-tracker",
+        "X-GitHub-Api-Version": "2022-11-28",
     }
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -50,17 +52,29 @@ def main() -> int:
     total_releases = 0
 
     for repo in repos:
-        name = repo["name"]
-        stars = int(repo.get("stargazers_count", 0))
-        releases = gh_get(f"https://api.github.com/repos/{USERNAME}/{name}/releases?per_page=100")
+        name = repo.get("name", "")
+        if not name:
+            continue
+        stars = int(repo.get("stargazers_count") or 0)
+        try:
+            releases = gh_get(
+                f"https://api.github.com/repos/{USERNAME}/{name}/releases?per_page=100"
+            )
+        except urllib.error.HTTPError as exc:
+            print(f"[WARN] Skipping {name} releases (HTTP {exc.code})")
+            continue
+        except Exception as exc:
+            print(f"[WARN] Skipping {name} releases ({exc})")
+            continue
+
         published = [r for r in releases if not r.get("draft") and not r.get("prerelease")]
         if not published:
             continue
         total_releases += len(published)
         latest = published[0]
-        tag = latest.get("tag_name", "latest")
+        tag = latest.get("tag_name") or "latest"
         date = (latest.get("published_at") or "")[:10]
-        url = latest.get("html_url", repo["html_url"])
+        url = latest.get("html_url") or repo.get("html_url", "")
         release_rows.append((date, name, tag, url, stars))
 
     release_rows.sort(reverse=True)
@@ -75,7 +89,9 @@ def main() -> int:
         "| --- | --- | --- | --- |",
     ]
     for date, name, tag, url, stars in release_rows:
-        lines.append(f"| [`{name}`](https://github.com/{USERNAME}/{name}) | [`{tag}`]({url}) | `{date}` | `{stars}` |")
+        lines.append(
+            f"| [`{name}`](https://github.com/{USERNAME}/{name}) | [`{tag}`]({url}) | `{date}` | `{stars}` |"
+        )
     lines.append("")
     lines.append(f"*Auto-synced from GitHub API on `{updated}`.*")
     lines.append(END)
@@ -83,15 +99,20 @@ def main() -> int:
 
     readme = README_PATH.read_text(encoding="utf-8") if README_PATH.exists() else f"# {USERNAME}\n"
     if START in readme and END in readme:
-        new_readme = re.sub(rf"{re.escape(START)}.*?{re.escape(END)}", block, readme, flags=re.S)
+        new_readme = re.sub(
+            rf"{re.escape(START)}.*?{re.escape(END)}",
+            lambda _: block,
+            readme,
+            flags=re.S,
+        )
     else:
         new_readme = readme.rstrip() + "\n\n## Live Published Releases\n\n" + block + "\n"
 
     if new_readme != readme:
         README_PATH.write_text(new_readme, encoding="utf-8")
-        print(f"Updated README.md: {total_releases} total releases across {len(release_rows)} repos.")
+        print(f"[OK] Updated README.md: {total_releases} total releases across {len(release_rows)} repos.")
     else:
-        print(f"No change: {total_releases} total releases across {len(release_rows)} repos.")
+        print(f"[OK] No change: {total_releases} total releases across {len(release_rows)} repos.")
     return 0
 
 
