@@ -214,7 +214,7 @@ These 12 repositories are **just the foundation**. I am actively expanding this 
 | Repository | Latest Release | Published | Stars |
 | --- | --- | --- | --- |
 | [`watt-osc`](https://github.com/metopq/watt-osc) | [`v2.3.0`](https://github.com/metopq/watt-osc/releases/tag/v2.3.0) | `2026-12-22` | `2` |
-| [`phonescope`](https://github.com/metopq/phonescope) | [`v2.0.1`](https://github.com/metopq/phonescope/releases/tag/v2.0.1) | `2026-12-22` | `5` |
+| [`phonescope`](https://github.com/metopq/phonescope) | [`v2.0.1`](https://github.com/metopq/phonescope/releases/tag/v2.0.1) | `2026-12-22` | `6` |
 | [`bitcoin-endgame-ai-cryptography`](https://github.com/metopq/bitcoin-endgame-ai-cryptography) | [`v1.0.0`](https://github.com/metopq/bitcoin-endgame-ai-cryptography/releases/tag/v1.0.0) | `2026-12-21` | `2` |
 | [`slopsquat-guard`](https://github.com/metopq/slopsquat-guard) | [`v1.0.0`](https://github.com/metopq/slopsquat-guard/releases/tag/v1.0.0) | `2026-12-20` | `1` |
 | [`skill-audit`](https://github.com/metopq/skill-audit) | [`v1.0.0`](https://github.com/metopq/skill-audit/releases/tag/v1.0.0) | `2026-12-20` | `1` |
@@ -231,5 +231,5 @@ These 12 repositories are **just the foundation**. I am actively expanding this 
 | [`mcp-guard`](https://github.com/metopq/mcp-guard) | [`v1.0.1`](https://github.com/metopq/mcp-guard/releases/tag/v1.0.1) | `2026-12-08` | `2` |
 | [`seeker-lens`](https://github.com/metopq/seeker-lens) | [`v1.0.0`](https://github.com/metopq/seeker-lens/releases/tag/v1.0.0) | `2026-12-07` | `2` |
 
-*Auto-synced from GitHub API on `2026-12-24 04:53 UTC`.*
+*Auto-synced from GitHub API on `2026-12-24 13:15 UTC`.*
 <!-- LIVE-RELEASES:END -->
